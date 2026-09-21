@@ -1,0 +1,28 @@
+project_id = "xgwwldplsdatuxdhapnn"
+
+[functions.dariyah-generate]
+entrypoint = "./functions/dariyah/generate/index.ts"
+
+[functions.dariyah-image-to-video]
+entrypoint = "./functions/dariyah/image-to-video/index.ts"
+
+[functions.dariyah-text-to-video]
+entrypoint = "./functions/dariyah/text-to-video/index.ts"
+
+[functions.dariyah-scene-builder]
+entrypoint = "./functions/dariyah/scene-builder/index.ts"
+
+[functions.dariyah-storyboard]
+entrypoint = "./functions/dariyah/storyboard/index.ts"
+
+[functions.dariyah-audio-sync]
+entrypoint = "./functions/dariyah/audio-sync/index.ts"
+
+[functions.dariyah-character-consistency]
+entrypoint = "./functions/dariyah/character-consistency/index.ts"
+
+[functions.dariyah-render]
+entrypoint = "./functions/dariyah/render/index.ts"
+
+[functions.dariyah-projects]
+entrypoint = "./functions/dariyah/projects/index.ts"
